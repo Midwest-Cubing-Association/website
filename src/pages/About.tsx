@@ -1,10 +1,35 @@
-function About() {
+import Page, { Action } from '../components/Page'
+import { about } from '../data/copy.json'
+import image from '../assets/about.webp'
+export default function About() {
   return (
-    <main>
-      <h1>About</h1>
-      <p>About page coming soon.</p>
-    </main>
-  );
+    <Page title="About" image="corn">
+      <section className="panel feature">
+        <img
+          src={image}
+          alt="A colorful origami puzzle surrounded by paper shapes"
+        />
+        <div className="pad prose">
+          {about.slice(0, 3).map((t) => (
+            <p key={t}>{t}</p>
+          ))}
+          <Action url="/contact">Contact Us</Action>
+        </div>
+      </section>
+      <section className="pad panel team">
+        <h2>Our Team</h2>
+        <p>{about[3]}</p>
+        <ul>
+          {about.slice(4).map((t) => {
+            const [name, role] = t.split(' - ')
+            return (
+              <li key={name}>
+                <b>{name}</b> <span>- {role}</span>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+    </Page>
+  )
 }
-
-export default About;

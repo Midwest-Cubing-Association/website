@@ -1,6 +1,7 @@
 @font-face {
   font-family: Manrope;
-  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2')
+    format('woff2');
   font-weight: 200 800;
   font-display: swap;
 }
@@ -71,8 +72,7 @@ img {
 .entry button,
 .burger,
 .social,
-.more,
-.transport {
+.more {
   display: flex;
   align-items: center;
 }
@@ -219,7 +219,12 @@ img {
 .water {
   top: 70%;
   background:
-    radial-gradient(ellipse 40% 55% at 73% 20%, #93edff9e 0%, #3cabea6b 30%, transparent 84%),
+    radial-gradient(
+      ellipse 40% 55% at 73% 20%,
+      #93edff9e 0%,
+      #3cabea6b 30%,
+      transparent 84%
+    ),
     linear-gradient(transparent, #104570 29%, #062645 79%, #041f37);
   mask-image: linear-gradient(transparent, #000 22%);
 }
@@ -261,7 +266,6 @@ img {
   text-wrap: pretty;
 }
 .intro {
-  --progress: 0;
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -273,7 +277,8 @@ img {
   left: 74%;
   top: 49%;
   transform: translate(-50%, -50%);
-  -webkit-box-reflect: below -27% linear-gradient(transparent 68%, #ffffff25 78%, #ffffff88);
+  -webkit-box-reflect: below -27%
+    linear-gradient(transparent 68%, #ffffff25 78%, #ffffff88);
 }
 .art canvas,
 .disc,
@@ -315,17 +320,11 @@ img {
   filter: blur(7px);
   transform: translate(-50%, -50%) scaleX(var(--depth, 1));
 }
-.transport,
 .down {
   position: absolute;
   bottom: 12.5%;
   pointer-events: auto;
 }
-.transport {
-  right: 0;
-  gap: 15px;
-}
-.transport button,
 .down {
   display: grid;
   place-items: center;
@@ -337,20 +336,8 @@ img {
   border-radius: 50%;
   transition: background 0.2s;
 }
-.transport button:hover,
 .down:hover {
   background: #b8eaff38;
-}
-.track {
-  background: #d4f5ff47;
-  width: clamp(85px, 8vw, 154px);
-  height: 2px;
-}
-.track div {
-  transform-origin: 0;
-  transform: scaleX(var(--progress));
-  background: white;
-  height: 100%;
 }
 .down {
   left: 50%;
@@ -390,10 +377,10 @@ img {
   object-fit: cover;
   transition: transform 0.55s;
 }
-article:last-child img {
+.cards article:last-child img {
   object-fit: contain;
 }
-article:has(a:hover) img {
+.cards article:has(a:hover) img {
   transform: scale(1.045);
 }
 .caption {
@@ -468,24 +455,6 @@ footer {
 .social img {
   width: 36px;
 }
-.subpage {
-  background: linear-gradient(#06325a, #095987);
-  min-height: 100svh;
-}
-.subpage main {
-  padding: calc(var(--header) + 12vh) 6%;
-  text-align: center;
-}
-.subpage h1 {
-  font:
-    800 clamp(40px, 7vw, 120px)/1.2 Barlow,
-    sans-serif;
-  text-transform: uppercase;
-}
-.subpage p {
-  margin: 24px 0;
-}
-
 @media (max-width: 1080px) {
   .bar nav {
     display: none;
@@ -534,14 +503,20 @@ footer {
     grid-template-columns: 1fr 1fr;
   }
 }
-@media (max-aspect-ratio: 10/11), (max-width: 740px) and (orientation: portrait) {
+@media (max-aspect-ratio: 10/11),
+  (max-width: 740px) and (orientation: portrait) {
   :root {
     --header: clamp(68px, 8.7svh, 92px);
   }
   .hero {
     height: max(690px, 100svh);
     background:
-      radial-gradient(ellipse 77% 41% at 50% 65%, #51bff2, #1277b4 44%, transparent 96%),
+      radial-gradient(
+        ellipse 77% 41% at 50% 65%,
+        #51bff2,
+        #1277b4 44%,
+        transparent 96%
+      ),
       linear-gradient(#082844, #093b63 70%, #082645);
   }
   .scene {
@@ -584,17 +559,12 @@ footer {
       radial-gradient(ellipse 78% 55% at 50% 20%, #68cbef85, transparent),
       linear-gradient(transparent, #05233e);
   }
-  .transport,
   .down {
     bottom: 7.5%;
   }
-  .transport button,
   .down {
     width: 40px;
     height: 40px;
-  }
-  .track {
-    width: 48px;
   }
   .down {
     left: 0;
@@ -676,7 +646,6 @@ footer {
     line-height: 1.35;
     margin-top: 18px;
   }
-  .transport,
   .down {
     bottom: 8%;
   }
@@ -711,7 +680,8 @@ footer {
   transform: rotate(calc((var(--flight, 0) - 0.5) * -12deg));
   filter: drop-shadow(0 0 4px #61d9ff);
 }
-@media (max-aspect-ratio: 10/11), (max-width: 740px) and (orientation: portrait) {
+@media (max-aspect-ratio: 10/11),
+  (max-width: 740px) and (orientation: portrait) {
   .atmosphere,
   .art {
     left: 50%;
@@ -747,7 +717,7 @@ footer {
   }
 }
 
-/* Keep the player controls reachable on shorter phone screens. */
+/* Keep the scroll arrow reachable on shorter phone screens. */
 @media (orientation: portrait) and (max-height: 690px) {
   .hero {
     height: max(560px, 100svh);
@@ -756,7 +726,6 @@ footer {
     top: 63%;
     width: min(107vw, 49svh);
   }
-  .transport,
   .down {
     bottom: 6%;
   }
@@ -771,11 +740,9 @@ footer {
   .hero {
     height: max(315px, 100svh);
   }
-  .transport,
   .down {
     bottom: 6%;
   }
-  .transport button,
   .down {
     width: 34px;
     height: 34px;
@@ -787,8 +754,5 @@ footer {
   .art {
     top: 52%;
     width: min(61vw, 77svh);
-  }
-  .track {
-    width: 58px;
   }
 }

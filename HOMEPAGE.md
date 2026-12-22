@@ -1,47 +1,27 @@
-# MCA homepage
+# Midwest Cubing Association website
 
-This is a complete working copy of the Vite project. The original Git history, installed packages and generated build output are excluded. The original deployment workflow and Vite base path are unchanged.
+## Apply this update on Windows
 
-## Preview locally on Windows
+This update goes into your existing website repository with the cinematic homepage already installed. Keep the .git folder. It contains the Git history and the connection to GitHub.
 
-1. Extract the ZIP to a new folder. Open the inner **website** folder in VS Code.
-2. Select **Terminal → New Terminal**. Check that the prompt is in the folder containing package.json.
-3. Run these commands one at a time, using Node 24 to match GitHub Actions.
+In the website folder, run `git status`. Commit or back up local edits before extracting the update. Keep both the existing project folder and the GitHub Actions workflow.
 
 ```powershell
+Expand-Archive -LiteralPath "$HOME\Downloads\MCA-Pages-Update.zip" -DestinationPath . -Force
 npm ci
+npm run lint
+npm run build
 npm run dev
 ```
 
-Open the local address shown in the terminal, usually http://localhost:5173/website/. Stop the server with Ctrl+C.
+Open the local address shown by Vite. Stop the server with Ctrl+C. The repository uses the /website/ base path and hash routes for GitHub Pages. A push to main starts the existing deployment workflow.
 
-To try the production build, run each command in order.
+## Content and maintenance
 
-```powershell
-npm run lint
-npm run build
-npm run preview
-```
-
-## Bring the homepage into the existing repository
-
-Keep the existing .git folder. On a new feature branch based on your latest working deployment, copy the following changed and added files from this folder into the matching locations in your existing project. Keep other work you have made since the original ZIP.
-
-- index.html, package.json, package-lock.json
-- src/App.tsx, src/index.css, src/pages/Home.tsx
-- src/components/SiteHeader.tsx, src/components/menu.ts and src/components/intro/
-- src/assets/competition.webp, delegates.webp, news.png, mca.webp, logo.png, facebook.png, instagram.png and discord.png
-
-Run the same installation, lint and build commands after copying. Only pushes to main and manual dispatch run the existing Pages workflow. Review changes before merging.
-
-## How the animation works
-
-- The 11.5-second sequence is deterministic. In src/components/intro/scene.ts each of three cubes uses a sequence of six layer turns. The 81 cubies become nine rings. Six curved leaves unfurl as the perspective camera moves around the cob.
-- studio.ts contains the materials and lighting. Intro.tsx controls playback and the transition into the original artwork. The supplied 100-pixel image is used for the favicon and small brand mark. The matching high-resolution original logo from the MCA homepage is used for the final frame.
-- Scrolling down more than 48 pixels and returning to the top restarts playback. The replay button runs it again on demand. Reduced-motion users see the logo first and can choose to play. Browsers without WebGL 2 get a static logo.
-- src/index.css controls the overlapping cards and responsive layout. For editorial changes, edit src/pages/Home.tsx.
-- During migration, src/components/menu.ts links unfinished sections to the existing site. Remove each mapping when the corresponding React route is ready. Move the remaining external MCA pages before switching the custom domain. The original placeholder routes remain available directly by hash, for example #/about.
-
-## Source material
-
-The wording, logo, event photograph, delegate photograph, merchandise promotion and social icons came from https://www.midwestcubing.org/. Project dependencies include Three.js, Manrope and Barlow Condensed. The two fonts are served locally through Fontsource.
+- Change the header and footer destinations in src/components/menu.ts. The pages live in src/pages. The responsive styles live in src/index.css and src/pages.css.
+- The homepage animation uses Three.js. It runs for 11.5 seconds on load and replays after scrolling more than 48 pixels down and returning to the top. Reduced motion and unavailable WebGL show the MCA mark immediately. The other pages use stills rendered from that sequence.
+- The text, profiles, photographs, records, FAQ answers and gallery captions were migrated from the MCA website. Original wording and spelling are preserved. Shared copy and links live in src/data/copy.json. Edit competition FAQ answers in src/data/questions.json. Update delegate profiles in src/data/delegates.json and their portraits in src/assets/portraits. Match the zero-based index of each slide in src/data/gallery.json to the filename in src/assets/gallery.
+- Upcoming.tsx gets competition listings from the WCA API. If the API is unavailable, the page filters the dated copy in src/data/schedule.json and hides past entries. Refresh that file periodically for offline use.
+- Midwest records are a snapshot of the MCA table taken on December 21, 2026. To update a record, edit src/data/records.json and the date in src/pages/Records.tsx. Each row begins with the event, followed by the single result's name, state, score and distinction, then the same four fields for the average.
+- Contact.tsx opens a draft in the visitor's email app. The visitor must send it there. The confirmation is shown only after the visitor indicates they sent the email. GitHub Pages does not process contact submissions.
+- Donate.tsx links to MCA's existing Wix donation page so the original PayPal button handles the payment. Before moving www.midwestcubing.org off Wix, replace this URL with MCA's verified PayPal donation link. The shop uses Bonfire. Public documents remain on Google Drive.

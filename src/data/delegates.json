@@ -1,1 +1,333 @@
-[]
+[
+  {
+    "name": "Brandon Reichman",
+    "state": "Illinois",
+    "bio": [
+      "Brandon has been cubing since 2007 and first attended a competition in 2015. In 2022 he joined the WCA Results Team, and became a delegate in 2024. His favorite event is 3x3x3 Fewest Moves, which is the most thrilling event according to Brandon. Brandon has lived in the Chicago area his whole life and is excited to bring more frequent competitions to the area."
+    ],
+    "image": "0.webp",
+    "label": "Contact Brandon",
+    "email": "mailto:breichman@worldcubeassociation.org"
+  },
+  {
+    "name": "Carter Thomas",
+    "state": "Illinois",
+    "bio": [
+      "Carter has been cubing and competing since 2018. This fall, he will be attending the University of Illinois to study computer science. He is a member of WCT and enjoys contributing to the cubing community. His favorite events are 5x5x5, 6x6x6, and 7x7x7 because they combine strategy, efficiency, and endurance. Carter is excited to continue competing and supporting competitions while pursuing his studies."
+    ],
+    "image": "1.webp",
+    "label": "Contact Carter",
+    "email": "mailto:cthomas@worldcubeassociation.org"
+  },
+  {
+    "name": "Chris Yeager",
+    "state": "Illinois",
+    "bio": [
+      "Chris has been competing in competitions since 2016. He is originally from New Hampshire, however moved to the Midwest in 2024. His favorite events are NxN’s and is eager to help out any way he can at competitions. Outside of cubing, he works in Competitive Sports and resides in Central Illinois."
+    ],
+    "image": "2.webp",
+    "label": "Contact Chris",
+    "email": "mailto:cmy040903@gmail.com"
+  },
+  {
+    "name": "Draco Tong",
+    "state": "Illinois",
+    "bio": [
+      "Draco started his speedcubing journey in California, organizing competitions there before moving to Illinois where he became a delegate in 2023. He has overseen more than 50 WCA competitions and more than 10 world records. He enjoys blindfolded events the most, with his proudest cubing accomplishments including a 5x5x5 Blindfolded mean (3 successful solves in a row) and solving 10 out of 10 cubes in 3x3x3 Multi-Blind. Outside of cubing, he studies engineering at Northwestern University, enjoys juggling, traveling, and photography, and plays a variety of musical instruments."
+    ],
+    "image": "3.webp",
+    "label": "Contact Draco",
+    "email": "mailto:dtong@worldcubeassociation.org"
+  },
+  {
+    "name": "Kit Clement",
+    "state": "Illinois",
+    "bio": [
+      "Kit has been cubing since 2008 and delegating since 2013. Kit served as the WCA Senior Delegate for US and Canada from 2017 to 2021 as well. He started delegating competitions in Michigan, then Oregon, and recently moved back to the Midwest in Illinois. His favorite event is 3x3x3 Fewest Moves, where he has won national championship podiums in 2015 and 2018. Outside of cubing, Kit enjoys disc golfing like many of the other delegates listed here, and is involved in statistics education as an instructor and researcher."
+    ],
+    "image": "4.webp",
+    "label": "Contact Kit",
+    "email": "mailto:kclement@worldcubeassociation.org"
+  },
+  {
+    "name": "Kurt Sparks",
+    "state": "Iowa",
+    "bio": [
+      "Kurt lives in Des Moines, IA with his family and started cubing about 2 years ago when his son Winston became interested in cubing and had a project for school that involved teaching others how to solve. He works for Ford Motor Company as a product manager and has a background in software engineering. Kurt's other interests are writing, playing tennis, and watching all the activities his kids are involved in."
+    ],
+    "image": "5.webp",
+    "label": "Contact Kurt",
+    "email": "mailto:ksparks@worldcubeassociation.org"
+  },
+  {
+    "name": "Dan Smith",
+    "state": "Kansas",
+    "bio": [
+      "Dan grew up in Ohio and got his first Rubik's Cube in 1981 while in middle school. He eventually averaged 75 seconds after reading \"The Simple Solution to the Rubik's Cube\". For the next 35+ years he solved it casually with terrible finger tricks and look ahead. In 1988, however, he wrote a computer program that could scramble and solve the 3x3x3 Cube then also wrote a program to model the 5x5x5 cube which didn't even exist then -- he was able to solve that 5x5x5 cube virtually with his own slow method. In 2018, in a mid-life crisis, he wondered if he could break his old high school record of 54 seconds. After learning Jeffrey Varasano's Corners First method then CFOP, Dan signed up for a local competition he saw online. He asked the delegate at the competition what it would take for him to be a delegate, then was given that chance in 2022 after competitions came back after COVID. Dan's passion in cubing is talking to young people and seeing the same enthusiasm in their eyes for solving the cube as he had as a kid!"
+    ],
+    "image": "6.webp",
+    "label": "Contact Dan",
+    "email": "mailto:dsmith@worldcubeassociation.org"
+  },
+  {
+    "name": "Lydia Workman",
+    "state": "Kansas",
+    "bio": [
+      "Lydia started cubing back in 2018 and she has loved it ever since. Since being given the opportunity to help organize in early 2022, and being made a delegate in 2023, Lydia been eager to help the cubing community and bring more comps to the Midwest. She delegates many comps in her hometown, Wichita KS, as well as other comps in her surrounding area. This includes northern Oklahoma, and west Arkansas. She always loved NxN events, but her favorite event by far is 7x7."
+    ],
+    "image": "7.webp",
+    "label": "Contact Lydia",
+    "email": "mailto:Lworkman@worldcubeassociation.org"
+  },
+  {
+    "name": "Garrett Hadaway",
+    "state": "Kentucky",
+    "bio": [
+      "Garrett started cubing in 2014 and started competing infrequently in 2015. He took a hiatus from cubing from 2019-2022 and is back and competing almost every weekend now! Garrett is excited to become an even bigger part of this community as a delegate, and looks forward to growing in the delegate role along with the community. His day job is as an event coordinator, so he is able to use the skills he uses every day in his job as a way to provide more opportunities to cubers! In his free time Garrett enjoys running, playing video games, cubing (obviously) and hanging out with his cats!"
+    ],
+    "image": "8.webp",
+    "label": "Contact Garrett",
+    "email": "mailto:garretthadaway@gmail.com"
+  },
+  {
+    "name": "Glenn Koster",
+    "state": "Kentucky",
+    "bio": [
+      "Glenn moved to the Midwest from Texas in 2016. In 2021 he re-discovered cubing after first having casually solved the cube in the 1980's as a boy and then forgetting that skill for 35 years. In 2022 Glenn attended his first competition. With each competition that followed he felt more connected to the community and knew he wanted to do more. In 2023 he organized his first competition, joined the WCA Integrity Committee in 2024, and decided to pursue becoming a delegate in 2025. Outside of cubing Glenn likes to spend time with his wife, Holli, his two adult children, and his dog, Caesar."
+    ],
+    "image": "9.webp",
+    "label": "Contact Glenn",
+    "email": "mailto:gkoster@worldcubeassociation.org"
+  },
+  {
+    "name": "Javier Gonzalez-Napoleoni",
+    "state": "Kentucky",
+    "bio": [
+      "This is Javier Gonzalez-Napoleoni but most people call him \"Javi.\" He has been speed cubing since 2011 and delegating since 2022. He is a mechanical engineer based out of the Louisville, KY area. Feel free to give him a holler if you need anything!"
+    ],
+    "image": "10.webp",
+    "label": "Contact Javier",
+    "email": "mailto:jnapoleoni@worldcubeassociation.org"
+  },
+  {
+    "name": "Seth Rowell",
+    "state": "Michigan",
+    "bio": [
+      "Seth has been solving cubes since 2009 and competing since 2014. His goal is to grow the Michigan speedcubing scene as much as possible, as well as provide the community memorable competition experiences. His greatest cubing accomplishment to date is organizing Great Lakes Championship 2022 in his hometown Port Huron, Michigan. Outside of cubing he enjoys playing games, spending time with his cat Tofu, and eating delicious food."
+    ],
+    "image": "11.webp",
+    "label": "Contact Seth",
+    "email": "mailto:srowell@worldcubeassociation.org"
+  },
+  {
+    "name": "Tyler Rose",
+    "state": "Michigan",
+    "bio": [
+      "Born and raised in Michigan, Tyler learned how to solve a Rubik's Cube in 2008 but didn't start speedcubing until 2018. He started competing in 2022 and quickly dove headfirst into the WCA world. Now that he has been appointed to delegate in 2024, he plans to focus on bringing more fun, welcoming, and fair competitions to the community.",
+      "Besides cubing, Tyler has a wide array of interests and hobbies including drumming, video games, digital art, and chess. In 2017 he graduated from Michigan State University with a bachelors in Media & Information and now does data analysis as a profession."
+    ],
+    "image": "12.webp",
+    "label": "Contact Tyler",
+    "email": "mailto:trose@worldcubeassociation.org"
+  },
+  {
+    "name": "Yuxuan Chen",
+    "state": "Michigan",
+    "bio": [
+      "Yuxuan started cubing in 2010, attended her first competition in 2011, started organizing competitions in 2014, and was the president of Michigan Cubing Club from 2015 to 2020. She started delegating in 2023. Yuxuan works as a Data Engineer in Ann Arbor. In her free time, she coaches Academic Games and plays video games. Yuxuan wants to continue helping to grow the Michigan speedcubing community."
+    ],
+    "image": "13.webp",
+    "label": "Contact Yuxuan",
+    "email": "mailto:ychen@worldcubeassociation.org"
+  },
+  {
+    "name": "Lisa Kucala",
+    "state": "Minnesota",
+    "bio": [
+      "Lisa has been involved in the cubing community in Minnesota since her son Carter (Wisconsin delegate) started competing in 2015. After attending many competitions with Carter, and organizing or helping staff at most of them, Lisa finally learned to solve the cube in 2017, and now has competed in over 50 competitions herself. She is one of the founding members of the Midwest Cubing Association and has organized several competitions in Minnesota. Lisa is passionate about supporting and growing the community in Minnesota and the surrounding areas of the midwest region. She is semi-retired and enjoying spending some of her spare time giving back to the community that has been such a large part of her family for many years. Outside of working part-time and supporting the local cubing community, Lisa enjoys golf and traveling , and likes to spend as much of the cold Minnesota winter months as possible in warm places!"
+    ],
+    "image": "14.webp",
+    "label": "Contact Lisa",
+    "email": "mailto:lkucala@worldcubeassociation.org"
+  },
+  {
+    "name": "Walker Welch",
+    "state": "Minnesota",
+    "bio": [
+      "Walker grew up in Minnesota and started cubing casually in 2008 after being intrigued by seeing a Rubik's Cube at a local store. A few years later, Youtube videos of World Records and Tutorials peaked his interest and then decided to join his first competition in Fall of 2011. Over the years, Walker learned how welcoming and great the Cubing Community is and kept becoming more and more involved from Organizing to becoming a WCA Delegate in 2016. Walker also has served for the WCA Ethics Committee as a Leader and is currently a Board of Director for CubingUSA. Walker's favorite WCA events are 3x3x3 Fewest Moves, 7x7, and Clock with his proudest accomplishment being his 24.00 Fewest Moves World Record Average. Outside of Cubing, Walker works as a UPS Package Supervisor and in his free time enjoys getting outside and playing Disc Golf whenever he can!"
+    ],
+    "image": "15.webp",
+    "label": "Contact Walker",
+    "email": "mailto:wwelch@worldcubeassociation.org"
+  },
+  {
+    "name": "Katelyn Hinkley",
+    "state": "Missouri",
+    "bio": [
+      "Katelyn has been speed solving since 2012 and started competing in 2016. She hails from Springfield, Mo and works as a videographer & photographer at a music store. She hopes to also provide support for the North Arkansas area as well."
+    ],
+    "image": "16.webp",
+    "label": "Contact Katelyn",
+    "email": "mailto:khinkley@worldcubeassociation.org"
+  },
+  {
+    "name": "Chaeli Baker",
+    "state": "Nebraska",
+    "bio": [
+      "Chaeli started cubing in late 2017 after asking for a cube for Christmas, partly out of spite when her brother would not let her try his, and was hooked from the start. She attended her first competition just a few months later in 2018 and has since competed in over 50 competitions. After taking a long break during COVID, she returned and began organizing competitions across eastern Nebraska and South Dakota. Since coming back, she has been especially into big cubes. Outside of cubing, Chaeli works as a manager at Culver’s while attending school full time in Omaha. She also enjoys hanging out with her five cats, who love to supervise solves, occasionally sabotage her timer, and make it very clear who’s really in charge."
+    ],
+    "image": "17.webp",
+    "label": "Contact Chaeli",
+    "email": "mailto:chaeli@myacs.com"
+  },
+  {
+    "name": "Coleton Pleiss",
+    "state": "Nebraska",
+    "bio": [
+      "Coleton has been cubing since he was about 9 years old, attending his first competition in 2017, and becoming a delegate in 2023. His favorite event is 3x3 Blindfolded. Outside of cubing, Coleton enjoys playing rhythm and platformer games. He also bowls competitively in college. Coleton currently attends the University of South Florida in Tampa, so most of his time in the Midwest is going to be in the Summer and Winter."
+    ],
+    "image": "18.webp",
+    "label": "Contact Coleton",
+    "email": "mailto:cpleiss@worldcubeassociation.org"
+  },
+  {
+    "name": "Francisco Garcia",
+    "state": "Nebraska",
+    "bio": [
+      "Francisco (aka Cisco) has been cubing since 2010 and first attended a competition in 2013 while on a trip in Mexico. Cisco has always enjoyed 2x2-4x4, but has recently taken an interest in megaminx, square-1, and 3x3 blind. Cisco lives in Omaha where he works as a bridge engineer. Cisco has many hobbies and interests such as golfing, playing and watching soccer, traveling, Nebraska Cornhusker football, and volunteering."
+    ],
+    "image": "19.webp",
+    "label": "Contact Francisco",
+    "email": "mailto:fgarcia@worldcubeassociation.org"
+  },
+  {
+    "name": "Braden Richards",
+    "state": "Ohio",
+    "bio": [
+      "Braden is a speedcuber originally from Findlay Ohio, where he co-organized four competitions in 2018 and 2019. Before cubing, Braden spent his time as a professional magician where he was initially introduced to Rubik’s Cube magic. Braden was the president of The Rubik's Cube Club at Ohio State from 2020-2024 and has helped organize multiple competitions on campus including CubingUSA Great Lakes Championship 2023. He is currently a member of the WCA Archive Team, where he researches WCA and speedcubing history including world records and historic competitions. In his spare time, Braden likes to play Guitar Hero and solve unofficial puzzles like Mirror Blocks."
+    ],
+    "image": "20.webp",
+    "label": "Contact Braden",
+    "email": "mailto:brichards@worldcubeassociation.org"
+  },
+  {
+    "name": "Evan Brown",
+    "state": "Ohio",
+    "bio": [
+      "Evan initially started cubing in high school in 2013. After a long break in college, he returned to competitions in 2022, became a delegate in 2023, and joined the MCA board in 2024. His favorite event is FMC. He is always happy to be asked if you are looking for a delegate in Kentucky/Ohio/Indiana! Outside of cubing, Evan works as a software engineer and enjoys exploring national parks."
+    ],
+    "image": "21.webp",
+    "label": "Contact Evan",
+    "email": "mailto:ebrown1@worldcubeassociation.org"
+  },
+  {
+    "name": "Levi Gibson",
+    "state": "Ohio",
+    "bio": [
+      "Levi started cubing in 2017 and started competing in 2018. Levi is also a member of the WCA Software Team. Levi's favorite event is FMC. Levi believes in a cubing community that is fun and welcoming to all!"
+    ],
+    "image": "22.webp",
+    "label": "Contact Levi",
+    "email": "mailto:lgibson2@oberlin.edu"
+  },
+  {
+    "name": "Mason Langenderfer",
+    "state": "Ohio",
+    "bio": [
+      "Mason has been speedcubing competitively since 2013 and organized his first competition in 2014. Beginning in 2023, Mason has acted as the region lead for the Great Lakes region. He specializes in blindsolving events and loves traveling for competitions. He is a data analyst by trade, and in his free time enjoys exercising, cooking, and researching new travel destinations."
+    ],
+    "image": "23.webp",
+    "label": "Contact Mason",
+    "email": "mailto:mlangenderfer@worldcubeassociation.org"
+  },
+  {
+    "name": "Wesley Barwinski",
+    "state": "Ohio",
+    "bio": [
+      "Wesley has been cubing since 2013 after learning to solve a 3x3 on a long road trip. After cubing off and on for several years, he got back into cubing in college and created a cubing club at Bowling Green State University in Northwest Ohio. He attended his first WCA competition in 2023. His favorite events are 4x4 Blindfolded, 5x5 Blindfolded, and 3x3 Multi-Blind. Wesley currently works at a science museum in Toledo."
+    ],
+    "image": "24.webp",
+    "label": "Contact Wesley",
+    "email": "mailto:wbarwin@gmail.com"
+  },
+  {
+    "name": "Zach Garber",
+    "state": "Ohio",
+    "bio": [
+      "Zach has been cubing since 2009 and attended his first official competition in 2014. Since then he has competed in over 100 competitions in more than 20 states. Zach became a delegate in early 2017 and has helped delegate more than 50 competitions. Zach does the IT Work for a local school district in Ohio."
+    ],
+    "image": "25.webp",
+    "label": "Contact Zach",
+    "email": "mailto:zgarber@worldcubeassociation.org"
+  },
+  {
+    "name": "Ben Tibbetts",
+    "state": "South Dakota",
+    "bio": [
+      "Ben has been cubing since 2013 and attended his first competition in 2017, where he fell in love with staffing competitions and helping them run well. When not studying to become an engineer, Ben enjoys reading, playing video games with friends, and (of course) cubing."
+    ],
+    "image": "26.webp",
+    "label": "Contact Ben",
+    "email": "mailto:benctibbetts@gmail.com"
+  },
+  {
+    "name": "Ryan Schock",
+    "state": "South Dakota",
+    "bio": [
+      "Ryan first started cubing in 2015, and attended his first competition in 2018. Originally from the Sioux Falls area, he is currently pursuing a degree in Electrical Engineering in Rapid City. Ryan earned promotion to trainee delegate in Spring 2024 and is excited to help grow the community in South Dakota. Ryan’s three favorite events are 3x3, 4x4, and 3BLD. His other hobbies include disc golfing and playing soccer."
+    ],
+    "image": "27.webp",
+    "label": "Contact Ryan",
+    "email": "mailto:RyanSchock4@gmail.com"
+  },
+  {
+    "name": "Carter Kucala",
+    "state": "Wisconsin",
+    "bio": [
+      "Carter has been attending WCA competitions in 2015, and became a delegate in 2022. He is an impressive all-around cuber and also broke the Skewb world record average in December of 2021. In addition to being a delegate, Carter also works as a member of both the WCA Regulations Committee and WCA Disciplinary Committee. Although his primary home is in Minnesota, he is currently attending college at UW Madison. Carter is looking forward to helping grow the Midwest Cubing Community by bringing competitions to more areas that have not had them before."
+    ],
+    "image": "28.webp",
+    "label": "Contact Carter",
+    "email": "mailto:ckucala@worldcubeassociation.org"
+  },
+  {
+    "name": "Josh Feran",
+    "state": "Wisconsin",
+    "bio": [
+      "Josh is from Madison and started cubing in 2009. He was the U.S. National Champion in Clock two years in a row (2016 and 2017). He also holds the current World Record for the most competitions and most completed solves in 1 year! Josh has delegated over 40 competitions."
+    ],
+    "image": "29.webp",
+    "label": "Contact Josh",
+    "email": "mailto:jferan@worldcubeassociation.org"
+  },
+  {
+    "name": "Luke Selle",
+    "state": "Wisconsin",
+    "bio": [
+      "Luke learned how to solve a Rubik's cube during the COVID pandemic and started competing in 2022. From the start, he was interested in building a cubing community in his hometown of Sturgeon Bay, organizing several competitions and starting a club before becoming a delegate in 2025. Luke enjoys practicing all 17 WCA events as well as unofficial events, and his proudest accomplishment is completing his WCA profile in May 2026. Luke attends Michigan Tech for mathematics and enjoys cubing, golfing, and playing percussion in his free time."
+    ],
+    "image": "30.webp",
+    "label": "Contact Luke",
+    "email": "mailto:lselle@worldcubeassocation.org"
+  },
+  {
+    "name": "Simon Kellum",
+    "state": "Wisconsin",
+    "bio": [
+      "Simon started attending competitions in 2016. Since then he has attended over 100, getting a world record in Pyraminx in the process. In 2022 he joined the WCA Results Team, and became a delegate in 2023. Outside of cubing he is a mathematics student at the University of Wisconsin- Madison."
+    ],
+    "image": "31.webp",
+    "label": "Contact Simon",
+    "email": "mailto:skellum@worldcubeassociation.org"
+  },
+  {
+    "name": "Zeke Mackay",
+    "state": "Wisconsin",
+    "bio": [
+      "Zeke is from the Milwaukee area and has been cubing since 2014. He has been attending WCA competitions since 2015 and has been regularly organizing competitions in Wisconsin since lockdown ended. He is currently a member of the WCA Competition Announcement Team and Advisory Council. He is primarily an all-rounder but his favorite event is Clock. Zeke is excited to help grow the Midwest cubing community in the coming years!"
+    ],
+    "image": "32.webp",
+    "label": "Contact Zeke",
+    "email": "mailto:zmackay@worldcubeassociation.org"
+  }
+]

@@ -1,10 +1,18 @@
-function News() {
+import Page, { Action } from '../components/Page'
+import image from '../assets/news.png'
+export default function News() {
   return (
-    <main>
-      <h1>News</h1>
-      <p>News page coming soon.</p>
-    </main>
-  );
+    <Page title="News">
+      <section className="panel feature merch">
+        <img
+          src={image}
+          alt="Online store – new merchandise! T-shirts and hoodies, hats and beanies."
+        />
+        <div className="pad prose">
+          <h2>Online Store</h2>
+          <Action url="/store">Shop Here!</Action>
+        </div>
+      </section>
+    </Page>
+  )
 }
-
-export default News;

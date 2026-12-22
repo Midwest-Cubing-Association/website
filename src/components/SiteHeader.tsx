@@ -3,9 +3,9 @@ import { Link, useLocation } from 'react-router'
 import logo from '../assets/logo.png'
 import small from '../assets/mca.webp'
 
-import { menu, destination } from './menu'
+import { menu } from './menu'
 export function NavLink({ name, url }: { name: string; url: string }) {
-  const href = destination(url)
+  const href = url
   return href.startsWith('/') ? (
     <Link to={href} onClick={() => window.scrollTo(0, 0)}>
       {name}
@@ -64,7 +64,9 @@ export default function SiteHeader() {
         <nav aria-label="Menu" id="menu" className={mobile ? 'open' : ''}>
           {menu.map(({ name, url, children }) => {
             if (name === 'Online Store') return null
-            const active = location.pathname === url
+            const active =
+              location.pathname === url ||
+              children?.some(([, path]) => path === location.pathname)
             return (
               <div className={'entry' + (active ? ' current' : '')} key={url}>
                 <NavLink name={name} url={url} />
@@ -75,7 +77,12 @@ export default function SiteHeader() {
                       aria-expanded={expanded === url}
                       onClick={() => setExpanded(expanded === url ? '' : url)}
                     >
-                      <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true">
+                      <svg
+                        width="12"
+                        height="8"
+                        viewBox="0 0 12 8"
+                        aria-hidden="true"
+                      >
                         <path
                           d="m1 1 5 5 5-5"
                           fill="none"
@@ -97,7 +104,7 @@ export default function SiteHeader() {
             )
           })}
         </nav>
-        <a className="shop" href={destination('/store')}>
+        <Link className="shop" to="/store">
           <svg
             width="20"
             height="20"
@@ -112,7 +119,7 @@ export default function SiteHeader() {
             <path d="M4.8 7.5h14.4L21 21H3zM8.5 10V6a3.5 3.5 0 1 1 7 0v4" />
           </svg>
           Online Store
-        </a>
+        </Link>
         <button
           className="burger"
           aria-label="Menu"

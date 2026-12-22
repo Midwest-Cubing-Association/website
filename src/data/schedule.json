@@ -1,0 +1,709 @@
+{
+  "states": [
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Nebraska",
+    "North Dakota",
+    "Ohio",
+    "South Dakota",
+    "Wisconsin"
+  ],
+  "asOf": "2026-12-21",
+  "rows": [
+    {
+      "id": "FTOIceBreakerMinnesota2027",
+      "name": "FTO Ice Breaker Minnesota 2027",
+      "city": "New Brighton, Minnesota",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "minx",
+        "fto"
+      ]
+    },
+    {
+      "id": "FTOintheMadisonNewYear2027",
+      "name": "FTO in the Madison New Year 2027",
+      "city": "Madison, Wisconsin",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "event_ids": [
+        "333",
+        "666",
+        "333bf",
+        "clock",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "ImaginationStationA2027",
+      "name": "Imagination Station A 2027",
+      "city": "Toledo, Ohio",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "event_ids": [
+        "333",
+        "222",
+        "fto"
+      ]
+    },
+    {
+      "id": "NoRushinProspect2027",
+      "name": "No Rush in Prospect 2027",
+      "city": "Prospect, Kentucky",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "event_ids": [
+        "666",
+        "777",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "ImaginationStationB2027",
+      "name": "Imagination Station B 2027",
+      "city": "Toledo, Ohio",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "event_ids": [
+        "333",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "GreenOHWinter2027",
+      "name": "Green OH Winter 2027",
+      "city": "Uniontown, Ohio",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "333oh"
+      ]
+    },
+    {
+      "id": "IllinoisQuietChampionship2027",
+      "name": "Illinois Quiet Championship 2027",
+      "city": "Machesney Park, Illinois",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "event_ids": [
+        "333bf",
+        "333fm",
+        "444bf",
+        "555bf",
+        "333mbf"
+      ]
+    },
+    {
+      "id": "KCKC11BigandAwkward2027",
+      "name": "KCKC 11 Big and Awkward 2027",
+      "city": "Grandview, Missouri",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "event_ids": [
+        "444",
+        "555",
+        "666",
+        "777",
+        "minx",
+        "fto"
+      ]
+    },
+    {
+      "id": "ToledoBigBlind2027",
+      "name": "Toledo Big & Blind 2027",
+      "city": "Toledo, Ohio",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "event_ids": [
+        "555",
+        "666",
+        "777",
+        "333bf",
+        "444bf",
+        "555bf",
+        "333mbf"
+      ]
+    },
+    {
+      "id": "IllinoisChampionship2027",
+      "name": "Illinois Championship 2027",
+      "city": "Machesney Park, Illinois",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-18",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "666",
+        "777",
+        "333oh",
+        "clock",
+        "minx",
+        "pyram",
+        "skewb",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "NorthStarMN2027",
+      "name": "North Star Cubing Challenge MN 2027",
+      "city": "Eagan, Minnesota",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "event_ids": [
+        "333",
+        "222",
+        "777",
+        "333bf",
+        "333fm",
+        "333oh",
+        "pyram",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "OhioStateWinter2027",
+      "name": "Ohio State Winter 2027",
+      "city": "Columbus, Ohio",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "event_ids": [
+        "555",
+        "666",
+        "777",
+        "fto"
+      ]
+    },
+    {
+      "id": "MichiganMini492027",
+      "name": "Michigan Mini 49 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "event_ids": [
+        "333",
+        "clock",
+        "fto"
+      ]
+    },
+    {
+      "id": "IowaWinterCooldown2027",
+      "name": "Iowa Winter Cooldown 2027",
+      "city": "Ames, Iowa",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "event_ids": [
+        "333",
+        "222",
+        "skewb",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "OldhamCountyWinter2027",
+      "name": "Oldham County Winter 2027",
+      "city": "La Grange, Kentucky",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "event_ids": [
+        "333",
+        "777",
+        "minx",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "BarbertonOHMini102027",
+      "name": "Barberton OH Mini 10 2027",
+      "city": "Barberton, Ohio",
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "event_ids": [
+        "444",
+        "555",
+        "333oh",
+        "minx"
+      ]
+    },
+    {
+      "id": "SunflowerStateKS2027",
+      "name": "Sunflower State KS 2027",
+      "city": "Topeka, Kansas",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "event_ids": [
+        "333",
+        "222",
+        "pyram",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "MichiganMini502027",
+      "name": "Michigan Mini 50 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "event_ids": [
+        "333",
+        "333bf",
+        "minx"
+      ]
+    },
+    {
+      "id": "CopperCountryWinterMini2027",
+      "name": "Copper Country Winter Mini 2027",
+      "city": "Houghton, Michigan",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "333oh",
+        "clock",
+        "fto"
+      ]
+    },
+    {
+      "id": "MadisonWinter2027",
+      "name": "Madison Winter 2027",
+      "city": "Madison, Wisconsin",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "event_ids": [
+        "333",
+        "222",
+        "minx",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "MartinsvilleAlmostQuiet2027",
+      "name": "Martinsville Almost Quiet 2027",
+      "city": "Martinsville, Indiana",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "event_ids": [
+        "333bf",
+        "333fm",
+        "333oh"
+      ]
+    },
+    {
+      "id": "OldhamCountySprinting2027",
+      "name": "Oldham County Sprinting 2027",
+      "city": "La Grange, Kentucky",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "event_ids": [
+        "333",
+        "222",
+        "444"
+      ]
+    },
+    {
+      "id": "CaseyCubeClash2027",
+      "name": "Casey Cube Clash 2027",
+      "city": "Casey, Illinois",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "event_ids": [
+        "333",
+        "222",
+        "666",
+        "777",
+        "skewb",
+        "sq1"
+      ]
+    },
+    {
+      "id": "IndianaChampionship2027",
+      "name": "Indiana Championship 2027",
+      "city": "Columbus, Indiana",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "666",
+        "777",
+        "333oh",
+        "clock",
+        "minx",
+        "pyram",
+        "skewb",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "TwinCities2x2Takeover2027",
+      "name": "Twin Cities 2x2 Takeover 2027",
+      "city": "Rosemount, Minnesota",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "event_ids": [
+        "333",
+        "222",
+        "minx",
+        "skewb",
+        "sq1"
+      ]
+    },
+    {
+      "id": "ClockingOutMountComfort2027",
+      "name": "Clocking Out Mount Comfort 2027",
+      "city": "Mount Comfort, Indiana",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "333oh",
+        "clock"
+      ]
+    },
+    {
+      "id": "MenomonieMixup2027",
+      "name": "Menomonie Mixup 2027",
+      "city": "Menomonie, Wisconsin",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "event_ids": [
+        "333",
+        "444",
+        "555",
+        "666",
+        "333bf",
+        "clock",
+        "minx",
+        "skewb",
+        "444bf"
+      ]
+    },
+    {
+      "id": "MorrowQuietMania2027",
+      "name": "Morrow Quiet Mania 2027",
+      "city": "Morrow, Ohio",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "event_ids": [
+        "333bf",
+        "333fm",
+        "sq1",
+        "444bf",
+        "555bf",
+        "333mbf"
+      ]
+    },
+    {
+      "id": "OmahaOddballs2027",
+      "name": "Omaha Oddballs 2027",
+      "city": "Omaha, Nebraska",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "event_ids": [
+        "333",
+        "333oh",
+        "minx",
+        "pyram",
+        "sq1",
+        "fto"
+      ]
+    },
+    {
+      "id": "QuadCitiesSaturday2027",
+      "name": "Quad Cities Saturday 2027",
+      "city": "Rock Island, Illinois",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "event_ids": [
+        "333",
+        "555",
+        "333oh",
+        "clock",
+        "fto"
+      ]
+    },
+    {
+      "id": "MorrowMixupMania2027",
+      "name": "Morrow Mixup Mania 2027",
+      "city": "Morrow, Ohio",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "minx",
+        "pyram",
+        "fto"
+      ]
+    },
+    {
+      "id": "MichiganMini512027",
+      "name": "Michigan Mini 51 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-18",
+      "event_ids": [
+        "333",
+        "444",
+        "333oh"
+      ]
+    },
+    {
+      "id": "FreshTurnsofSpringSTL2027",
+      "name": "Fresh Turns of Spring STL 2027",
+      "city": "St. Louis, Missouri",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-20",
+      "event_ids": [
+        "333",
+        "222",
+        "333bf",
+        "333oh",
+        "minx",
+        "fto"
+      ]
+    },
+    {
+      "id": "BowlingGreenSpring2027",
+      "name": "Bowling Green Spring 2027",
+      "city": "Bowling Green, Ohio",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "event_ids": [
+        "333",
+        "222",
+        "666",
+        "clock",
+        "skewb",
+        "sq1"
+      ]
+    },
+    {
+      "id": "CopperCountryCC2027",
+      "name": "Copper Country Cube Challenge 2027",
+      "city": "Houghton, Michigan",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "event_ids": [
+        "333",
+        "222",
+        "555",
+        "333bf",
+        "clock",
+        "pyram",
+        "fto"
+      ]
+    },
+    {
+      "id": "StAnsgar2027",
+      "name": "St. Ansgar 2027",
+      "city": "St. Ansgar, Iowa",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "clock",
+        "pyram",
+        "skewb",
+        "fto"
+      ]
+    },
+    {
+      "id": "BelpreShapesandSlices2027",
+      "name": "Belpre Shapes and Slices 2027",
+      "city": "Belpre, Ohio",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "event_ids": [
+        "333",
+        "222",
+        "555",
+        "777",
+        "clock",
+        "pyram",
+        "sq1"
+      ]
+    },
+    {
+      "id": "MichiganMini522027",
+      "name": "Michigan Mini 52 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-04-15",
+      "end_date": "2027-04-15",
+      "event_ids": [
+        "333",
+        "222",
+        "skewb"
+      ]
+    },
+    {
+      "id": "MinnesotaCubeMelt2027",
+      "name": "Minnesota Cube Melt 2027",
+      "city": "Eagan, Minnesota",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "event_ids": [
+        "333",
+        "444",
+        "555",
+        "clock",
+        "fto"
+      ]
+    },
+    {
+      "id": "NationalTrailOpenOH2027",
+      "name": "National Trail Open OH 2027",
+      "city": "New Paris, Ohio",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-01",
+      "event_ids": [
+        "333",
+        "222",
+        "555",
+        "clock",
+        "pyram",
+        "skewb"
+      ]
+    },
+    {
+      "id": "AroundtheClockGreenBay2027",
+      "name": "Around the Clock Green Bay 2027",
+      "city": "Green Bay, Wisconsin",
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-08",
+      "event_ids": [
+        "333",
+        "555",
+        "333oh",
+        "clock",
+        "pyram"
+      ]
+    },
+    {
+      "id": "NorthDakotaAeroCubers2027",
+      "name": "North Dakota Aero-Cubers 2027",
+      "city": "Fargo, North Dakota",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "minx",
+        "pyram",
+        "skewb"
+      ]
+    },
+    {
+      "id": "MichiganMini532027",
+      "name": "Michigan Mini 53 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-05-20",
+      "end_date": "2027-05-20",
+      "event_ids": [
+        "333",
+        "777",
+        "pyram"
+      ]
+    },
+    {
+      "id": "GreatLakesChampionship2027",
+      "name": "MCA Great Lakes Championship 2027",
+      "city": "Madison, Wisconsin",
+      "start_date": "2027-06-04",
+      "end_date": "2027-06-06",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "666",
+        "777",
+        "333bf",
+        "333fm",
+        "333oh",
+        "clock",
+        "minx",
+        "pyram",
+        "skewb",
+        "sq1",
+        "444bf",
+        "555bf",
+        "333mbf",
+        "fto"
+      ]
+    },
+    {
+      "id": "MichiganMini542027",
+      "name": "Michigan Mini 54 2027",
+      "city": "Plymouth, Michigan",
+      "start_date": "2027-06-17",
+      "end_date": "2027-06-17",
+      "event_ids": [
+        "333",
+        "666",
+        "clock"
+      ]
+    },
+    {
+      "id": "HeartlandChampionship2027",
+      "name": "MCA Heartland Championship 2027",
+      "city": "Council Bluffs, Iowa",
+      "start_date": "2027-08-13",
+      "end_date": "2027-08-15",
+      "event_ids": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "666",
+        "777",
+        "333bf",
+        "333fm",
+        "333oh",
+        "minx",
+        "pyram",
+        "skewb",
+        "sq1",
+        "444bf",
+        "555bf",
+        "333mbf",
+        "fto"
+      ]
+    }
+  ]
+}

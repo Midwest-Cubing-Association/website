@@ -1,0 +1,148 @@
+{
+  "comparison": [
+    "MCA collects revenue through Stripe",
+    "MCA pays major expenses (venue, table rental if needed, etc.)",
+    "Competition is covered by MCA insurance policy at no additional cost",
+    "Organizer pays minor expenses and gets reimbursed by MCA",
+    "MCA pays WCA dues",
+    "Profit / loss goes into MCA community account",
+    "Take advantage of non-profit rates when available",
+    "MCA provides organier toolkit, including lanyards and special goodies for newcomers",
+    "Organizer collects revenue through Stripe",
+    "Organizer pays all expenses (including venue). Sometimes these expenses must be paid before revenue is collected.",
+    "Organizer must track all revenue and expenses for tax purposes (may impact personal income)",
+    "Delegate pays WCA dues",
+    "Profits are sent back to delegate for further use in local WCA communities"
+  ],
+  "organize": [
+    "Are you interested in organizing a competition in your area? You have come to the right place! Click HERE to learn more about what's involved in organizing a competition. You can organize a competition on your own or get support from the Midwest Cubing Association! What's the difference?",
+    "Either way you will follow the World Cube Association Organizer Guidelines, but MCA helps reduce the financial burden on organizers and delegates for local competitions and streamlines the process for you!"
+  ],
+  "organizeLinks": [
+    {
+      "name": "HERE",
+      "url": "https://docs.google.com/document/d/1dZ6Rimt2KsLNHOrdTbobohaTWYF_lX6Y/edit"
+    },
+    {
+      "name": "Click here for Competition Organizer Steps and Tools",
+      "url": "/processes-and-tools"
+    }
+  ],
+  "titles": [
+    "Using MCA",
+    "Organizing on your own"
+  ],
+  "steps": [
+    "Contact a delegate in your area. Click here for a list of Midwest delegates. ",
+    "Find a suitable venue and agree on a date with your delegate. ",
+    "Review the competition organizer tools on this page to see the detailed steps involved. ",
+    "If you would like to leverage Midwest Cubing Association, contact us here to request support for your competition! ",
+    "Review and follow the MCA Competition Support Process for MCA supported competitions."
+  ],
+  "resources": [
+    {
+      "name": "here",
+      "url": "/delegates"
+    },
+    {
+      "name": "here",
+      "url": "mailto:contact@midwestcubing.org?subject=Competition%20Support%20Request"
+    },
+    {
+      "name": "MCA Competition Support Proces",
+      "url": "https://docs.google.com/document/d/1gMRar_UL2E5Xy9TL7GTuvxxmwwynrmQm/edit"
+    },
+    {
+      "name": "Competition Organizer Responsibilities",
+      "url": "https://docs.google.com/document/d/1dZ6Rimt2KsLNHOrdTbobohaTWYF_lX6Y/edit"
+    },
+    {
+      "name": "MCA Competition Support Process",
+      "url": "https://docs.google.com/document/d/1gMRar_UL2E5Xy9TL7GTuvxxmwwynrmQm/edit"
+    },
+    {
+      "name": "Organizer Tools & Templates",
+      "url": "https://drive.google.com/drive/folders/19yiwRz4lzuK932Lq38MvV8QDm6DLAH50?usp=drive_link"
+    },
+    {
+      "name": "Educational Resources",
+      "url": "https://www.worldcubeassociation.org/education"
+    },
+    {
+      "name": "Competition Organizer Guidelines",
+      "url": "https://www.worldcubeassociation.org/organizer-guidelines"
+    },
+    {
+      "name": "Current U.S. Competitions",
+      "url": "https://www.worldcubeassociation.org/competitions?&region=USA"
+    }
+  ],
+  "headings": [
+    "Competition Organization Steps",
+    "Competition Organization Tools / Processes",
+    "STEP 1 Contact a delegate in your area. Click here for a list of Midwest delegates. STEP 2 Find a suitable venue and agree on a date with your delegate. STEP 3 Review the competition organizer tools on this page to see the detailed steps involved. STEP 4 If you would like to leverage Midwest Cubing Association, contact us here to request support for your competition! STEP 5 Review and follow the MCA Competition Support Process for MCA supported competitions.",
+    "Midwest Cubing Association (MCA) Resources",
+    "World Cube Association (WCA) Resources"
+  ],
+  "general": [
+    "How can I learn to solve the cube?",
+    "There are many resources on the internet to help you learn how to solve the cube. Here is one very nice beginner tutorial, however there are many others as well. Sometimes it takes watching a few different videos to find one that matches your individual learning style.",
+    "What is the WCA?",
+    "The World Cube Association (WCA) is the organization that governs competitions for twisty puzzles, of which the Rubik's Cube is the most well known. The WCA appoints delegates who are responsible for making sure that all WCA competitions are run according to the WCA's mission, spirit, and regulations. You will find one or more delegate at every WCA competition.",
+    "How can I support the Midwest Cubing Association?",
+    "The Midwest Cubing Association is a 501(c)(3) tax-exempt non-profit organization, run entirely by volunteers. If you would like to volunteer to help, please reach out to us on our Contact page with your ideas and we will get back to you as soon as we can!"
+  ],
+  "about": [
+    "The purpose of the Midwest Cubing Association (MCA) is to help broaden and develop the cubing community in the Midwest area of the United States.",
+    "MCA helps support cubing competitions in the area, by providing a support mechanism for the financial aspect of organizing competitions, minimizing the financial risk to individuals that would like to hold competitions in their area.",
+    "Leveraging the MCA can also provide the benefit of leveraging non-profit rates at venues that offer that type of discount.",
+    "Board of Directors:",
+    "Walker Welch - Chair",
+    "Carter Kucala - Executive Director",
+    "Lisa Kucala - Secretary/Treasurer",
+    "Braden Richards - Member",
+    "Evan Brown - Member",
+    "Francisco Garcia - Member",
+    "Garrett Hadaway - Member",
+    "Glenn Koster - Member",
+    "Javier Gonzalez-Napoleoni - Member"
+  ],
+  "donate": [
+    "Midwest Cubing Association is a 501(c)(3) tax-exempt non-profit organization entirely run by volunteers, who dedicate many hours per week to supporting our community and enriching the lives of our competitors. We're happily accepting donations from anyone interested in contributing to our goal, and your donations are tax-deductible to the extent allowed by law.",
+    "We accept donations via Paypal. Please click the button here to make a donation:",
+    "We're actively on the lookout for opportunities to help our community grow in more ways. For example, we're in the process of launching a program to support acquiring more equipment for use by local delegates in the Midwest to support competitions in their areas. We are also looking to host more competitions in areas that have not had them before, as well as find other ways to help support the growth and interest of puzzle solving and cubing outside of the competition space."
+  ],
+  "tips": [
+    "Use this area to upload files you wish to share with your users. You can manage who has access to your files and what they can do, such as view & download, upload items and more."
+  ],
+  "competition": [
+    "UPCOMING COMPETITIONS",
+    "Find about upcoming competitions in your area!",
+    "Click here for competitions by state",
+    "MIDWEST RECORDS",
+    "Check here for Midwest records in every WCA event!",
+    "Midwest Records - Click Here"
+  ],
+  "contact": [
+    "If you would like to get in touch with us you can contact us through this form, and a member of the Midwest Cubing Association will get back to you within 1-2 business days.",
+    "Thanks you for contacting Midwest Cubing Association!"
+  ],
+  "delegate": [
+    "What is a delegate?",
+    "Delegates are the officials of the WCA, and they are responsible for ensuring the WCA Regulations are followed during the competition. They also handle incidents and are responsible for scrambles and results. If you ever have any doubts or questions, they should be your first choice for asking."
+  ],
+  "faqLinks": [
+    {
+      "name": "beginner tutorial",
+      "url": "https://www.youtube.com/watch?v=7Ron6MN45LY"
+    },
+    {
+      "name": "World Cube Association (WCA)",
+      "url": "https://www.worldcubeassociation.org/"
+    },
+    {
+      "name": "Contact",
+      "url": "/contact-us"
+    }
+  ]
+}

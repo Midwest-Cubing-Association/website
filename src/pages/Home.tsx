@@ -1,13 +1,8 @@
-import { menu } from '../components/menu'
 import Intro from '../components/intro/Intro'
-import { Brand, NavLink } from '../components/SiteHeader'
+import { NavLink } from '../components/SiteHeader'
 import competition from '../assets/competition.webp'
 import delegates from '../assets/delegates.webp'
 import store from '../assets/news.png'
-import instagram from '../assets/instagram.png'
-import facebook from '../assets/facebook.png'
-import discord from '../assets/discord.png'
-
 const sections = [
   {
     name: 'COMPETITIONS',
@@ -63,8 +58,8 @@ export default function Home() {
                 Midwest <span>Cubing</span> Association
               </h1>
               <p>
-                The Midwest Cubing Association (MCA) supports the cubing community in the midwest
-                area of the United States.
+                The Midwest Cubing Association (MCA) supports the cubing
+                community in the midwest area of the United States.
               </p>
             </div>
             <Intro />
@@ -72,13 +67,12 @@ export default function Home() {
               className="down"
               aria-label="Scroll to Competitions, Delegates and News"
               onClick={() => {
-                document
-                  .getElementById('highlights')
-                  ?.scrollIntoView({
-                    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches
-                      ? 'instant'
-                      : 'smooth',
-                  })
+                document.getElementById('highlights')?.scrollIntoView({
+                  behavior: matchMedia('(prefers-reduced-motion: reduce)')
+                    .matches
+                    ? 'instant'
+                    : 'smooth',
+                })
               }}
             >
               <Arrow />
@@ -96,7 +90,10 @@ export default function Home() {
                   <h2>{name}</h2>
                   {text && <p>{text}</p>}
                   <div className="more">
-                    <NavLink name={text ? 'More Info' : 'Shop Here!'} url={url} />
+                    <NavLink
+                      name={text ? 'More Info' : 'Shop Here!'}
+                      url={url}
+                    />
                     <Arrow />
                   </div>
                 </div>
@@ -105,41 +102,6 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer>
-        <div className="wrap bottom">
-          <div>
-            <Brand />
-            <p>
-              Contact Us:&nbsp;{' '}
-              <a href="mailto:contact@midwestcubing.org?subject=General%20Information%20Request">
-                contact@midwestcubing.org
-              </a>
-            </p>
-          </div>
-          <div>
-            <h2>MENU</h2>
-            <div className="sitemap">
-              {menu.map((item) => (
-                <NavLink key={item.url} {...item} />
-              ))}
-            </div>
-          </div>
-          <div>
-            <h2>SOCIAL MEDIA</h2>
-            <div className="social">
-              <a href="https://www.facebook.com/midwestcubing">
-                <img src={facebook} alt="Facebook" />
-              </a>
-              <a href="https://www.instagram.com/midwestcubing/">
-                <img src={instagram} alt="Instagram" />
-              </a>
-              <a href="https://discord.gg/PCgvX5FJmb">
-                <img src={discord} alt="Discord" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </footer>
     </>
   )
 }
