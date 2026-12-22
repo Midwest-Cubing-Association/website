@@ -1,19 +1,476 @@
-[
-["3x3x3","Luke Garrett","Indiana","3.44","","Luke Garrett","Indiana","4.94",""],
-["2x2x2","Luke Garrett","Indiana","0.51","Former NAR","Sujan Feist","Ohio","0.86","WR"],
-["4x4x4","Luke Garrett","Indiana","19.66","","Luke Garrett","Indiana","22.73",""],
-["5x5x5","Henry Lichner","Illinois","36.2","","Henry Lichner","Illinois","40.32",""],
-["6x6x6","Henry Lichner","Illinois","1:03.43","","Henry Lichner","Illinois","1:10.64",""],
-["7x7x7","Henry Lichner","Illinois","1:42.80","","Henry Lichner","Illinois","1:49.55",""],
-["3x3x3 Blindfolded","Stanley Chapel","Michigan","14.52","","Stanley Chapel","Michigan","15.71",""],
-["3x3x3 Fewest Moves","Mark Boyanowski","Michigan","17","Former WR","Brian Johnson","Wisconsin","19.00","WR"],
-["3x3x3 One-Handed","Luke Garrett","Indiana","6.48","","Luke Garrett","Indiana","7.72","WR"],
-["Clock","Volodymyr Kapustianskyi","North Dakota","1.64","WR","Volodymyr Kapustianskyi","North Dakota","2.31","NAR"],
-["Megaminx","Zeke Mackay","Wisconsin","26.87","","Zeke Mackay","Wisconsin","28.57",""],
-["Pyraminx","Simon Kellum","Wisconsin","0.73","WR","Jeriyah Griffin","Ohio","1.38",""],
-["Skewb","Carter Kucala","Wisconsin","0.75","WR","Carter Kucala","Wisconsin","1.52","NAR"],
-["Square-1","Brian Johnson","Wisconsin","4.1","","Brian Johnson","Wisconsin","5.40",""],
-["4x4x4 Blindfolded","Stanley Chapel","Michigan","51.96","WR","Stanley Chapel","Michigan","59.39","WR"],
-["5x5x5 Blindfolded","Stanley Chapel","Michigan","2:02.28","WR","Stanley Chapel","Michigan","2:27.63","WR"],
-["3x3x3 Multi-Blind","Stanley Chapel","Michigan","53/57 59:05","","","","",""]
-]
+{
+  "checked": "December 21, 2026",
+  "stateRankingsAsOf": "November 30, 2026",
+  "events": [
+    {
+      "id": "333",
+      "name": "3x3x3",
+      "single": {
+        "score": 344,
+        "worldRank": 15,
+        "northAmericaRank": 4,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      },
+      "average": {
+        "score": 488,
+        "worldRank": 16,
+        "northAmericaRank": 3,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      }
+    },
+    {
+      "id": "222",
+      "name": "2x2x2",
+      "single": {
+        "score": 51,
+        "worldRank": 19,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      },
+      "average": {
+        "score": 86,
+        "worldRank": 2,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2016FEIS01",
+            "name": "Sujan Feist",
+            "state": "Ohio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "444",
+      "name": "4x4x4",
+      "single": {
+        "score": 1861,
+        "worldRank": 18,
+        "northAmericaRank": 6,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      },
+      "average": {
+        "score": 2273,
+        "worldRank": 26,
+        "northAmericaRank": 6,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      }
+    },
+    {
+      "id": "555",
+      "name": "5x5x5",
+      "single": {
+        "score": 3198,
+        "worldRank": 8,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2018LICH05",
+            "name": "Henry Lichner",
+            "state": "Illinois"
+          }
+        ]
+      },
+      "average": {
+        "score": 3943,
+        "worldRank": 11,
+        "northAmericaRank": 3,
+        "holders": [
+          {
+            "id": "2018LICH05",
+            "name": "Henry Lichner",
+            "state": "Illinois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "666",
+      "name": "6x6x6",
+      "single": {
+        "score": 6343,
+        "worldRank": 9,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2018LICH05",
+            "name": "Henry Lichner",
+            "state": "Illinois"
+          }
+        ]
+      },
+      "average": {
+        "score": 7063,
+        "worldRank": 10,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2018LICH05",
+            "name": "Henry Lichner",
+            "state": "Illinois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "777",
+      "name": "7x7x7",
+      "single": {
+        "score": 9708,
+        "worldRank": 10,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2016PFEI01",
+            "name": "Jack Pfeifer",
+            "state": "Ohio"
+          }
+        ]
+      },
+      "average": {
+        "score": 10670,
+        "worldRank": 12,
+        "northAmericaRank": 3,
+        "holders": [
+          {
+            "id": "2016PFEI01",
+            "name": "Jack Pfeifer",
+            "state": "Ohio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "333bf",
+      "name": "3x3x3 Blindfolded",
+      "single": {
+        "score": 1452,
+        "worldRank": 15,
+        "northAmericaRank": 5,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      },
+      "average": {
+        "score": 1571,
+        "worldRank": 6,
+        "northAmericaRank": 3,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "333fm",
+      "name": "3x3x3 Fewest Moves",
+      "single": {
+        "score": 17,
+        "worldRank": 6,
+        "northAmericaRank": 3,
+        "holders": [
+          {
+            "id": "2014BOYA01",
+            "name": "Mark Boyanowski",
+            "state": "Michigan"
+          },
+          {
+            "id": "2013JOHN10",
+            "name": "Brian Johnson",
+            "state": "Wisconsin"
+          }
+        ]
+      },
+      "average": {
+        "score": 1900,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2013JOHN10",
+            "name": "Brian Johnson",
+            "state": "Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "333oh",
+      "name": "3x3x3 One-Handed",
+      "single": {
+        "score": 648,
+        "worldRank": 23,
+        "northAmericaRank": 6,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      },
+      "average": {
+        "score": 772,
+        "worldRank": 3,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2017GARR05",
+            "name": "Luke Garrett",
+            "state": "Indiana"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clock",
+      "name": "Clock",
+      "single": {
+        "score": 164,
+        "worldRank": 4,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2022KAPU01",
+            "name": "Volodymyr Kapustianskyi",
+            "state": "North Dakota"
+          }
+        ]
+      },
+      "average": {
+        "score": 226,
+        "worldRank": 3,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2022KAPU01",
+            "name": "Volodymyr Kapustianskyi",
+            "state": "North Dakota"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minx",
+      "name": "Megaminx",
+      "single": {
+        "score": 2669,
+        "worldRank": 20,
+        "northAmericaRank": 4,
+        "holders": [
+          {
+            "id": "2015MACK06",
+            "name": "Zeke Mackay",
+            "state": "Wisconsin"
+          }
+        ]
+      },
+      "average": {
+        "score": 2802,
+        "worldRank": 10,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2015MACK06",
+            "name": "Zeke Mackay",
+            "state": "Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyram",
+      "name": "Pyraminx",
+      "single": {
+        "score": 73,
+        "worldRank": 2,
+        "northAmericaRank": 2,
+        "holders": [
+          {
+            "id": "2016KELL12",
+            "name": "Simon Kellum",
+            "state": "Wisconsin"
+          }
+        ]
+      },
+      "average": {
+        "score": 138,
+        "worldRank": 5,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2023GRIF07",
+            "name": "Jeriyah Griffin",
+            "state": "Ohio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "skewb",
+      "name": "Skewb",
+      "single": {
+        "score": 75,
+        "worldRank": 2,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2015KUCA01",
+            "name": "Carter Kucala",
+            "state": "Wisconsin"
+          }
+        ]
+      },
+      "average": {
+        "score": 152,
+        "worldRank": 4,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2015KUCA01",
+            "name": "Carter Kucala",
+            "state": "Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sq1",
+      "name": "Square-1",
+      "single": {
+        "score": 285,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2013JOHN10",
+            "name": "Brian Johnson",
+            "state": "Wisconsin"
+          }
+        ]
+      },
+      "average": {
+        "score": 525,
+        "worldRank": 7,
+        "northAmericaRank": 6,
+        "holders": [
+          {
+            "id": "2013JOHN10",
+            "name": "Brian Johnson",
+            "state": "Wisconsin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "444bf",
+      "name": "4x4x4 Blindfolded",
+      "single": {
+        "score": 5196,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      },
+      "average": {
+        "score": 5939,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "555bf",
+      "name": "5x5x5 Blindfolded",
+      "single": {
+        "score": 11859,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      },
+      "average": {
+        "score": 14763,
+        "worldRank": 1,
+        "northAmericaRank": 1,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "333mbf",
+      "name": "3x3x3 Multi-Blind",
+      "single": {
+        "score": "53/57 59:05",
+        "worldRank": 10,
+        "northAmericaRank": 5,
+        "holders": [
+          {
+            "id": "2016CHAP04",
+            "name": "Stanley Chapel",
+            "state": "Michigan"
+          }
+        ]
+      },
+      "average": null
+    }
+  ]
+}

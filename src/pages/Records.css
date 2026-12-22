@@ -1,0 +1,90 @@
+.records .filters {
+  margin-bottom: 18px;
+}
+.record-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+.record-tools button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 8px 15px;
+  border: 1px solid #c8dfeb;
+  border-radius: 22px;
+  background: white;
+  font-size: 14px;
+  font-weight: 750;
+}
+.record-tools button:hover {
+  border-color: #0b6899;
+}
+.record-tools button[aria-pressed='true'] {
+  color: white;
+  background: #094672;
+  border-color: #094672;
+}
+.record-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 11px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  border-radius: 6px;
+  font-weight: 800;
+}
+.record-badge.WR {
+  color: #005136;
+  background: #acf5d2;
+}
+.record-badge.NAR {
+  color: #064275;
+  background: #cfeaff;
+}
+.records .result strong {
+  display: grid;
+  justify-items: end;
+  gap: 3px;
+  font-size: 1.1em;
+  line-height: 1.4;
+}
+.record-holders {
+  min-width: 0;
+}
+.record-holders div + div {
+  margin-top: 9px;
+}
+.record-holders a:hover,
+.record-holders a:focus-visible {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.record-source {
+  font-size: 15px;
+}
+.record-source p + p {
+  margin-top: 9px;
+}
+@media (max-width: 600px) {
+  .record-tools {
+    gap: 6px;
+  }
+  .record-tools button {
+    font-size: 13px;
+    padding: 7px 11px;
+  }
+  .records .result {
+    gap: 8px;
+  }
+  .records .result strong {
+    font-size: 16px;
+  }
+  .record-source {
+    font-size: 14px;
+  }
+}
