@@ -1,6 +1,15 @@
 import Page, { Action } from '../components/Page'
 import { about } from '../data/copy.json'
 import image from '../assets/about.webp'
+
+const mediaTeam = [
+  'Maxim Duncan',
+  'Chaeli Baker',
+  'Adam Schwenn',
+  'Zach Baruch',
+  'Charles Bois',
+]
+
 export default function About() {
   return (
     <Page title="About" image="corn">
@@ -18,8 +27,8 @@ export default function About() {
       </section>
       <section className="pad panel team">
         <h2>Our Team</h2>
-        <p>{about[3]}</p>
-        <ul>
+        <p id="board-heading">{about[3]}</p>
+        <ul aria-labelledby="board-heading">
           {about.slice(4).map((t) => {
             const [name, role] = t.split(' - ')
             return (
@@ -28,6 +37,14 @@ export default function About() {
               </li>
             )
           })}
+        </ul>
+        <p id="media-team-heading">Media Team:</p>
+        <ul aria-labelledby="media-team-heading">
+          {mediaTeam.map((name) => (
+            <li key={name}>
+              <b>{name}</b>
+            </li>
+          ))}
         </ul>
       </section>
     </Page>
