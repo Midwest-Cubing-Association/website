@@ -1,0 +1,163 @@
+html:has(.gift[open]) {
+  overflow: hidden;
+}
+.gift {
+  width: min(460px, calc(100% - 28px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  margin: auto;
+  border: 0;
+  border-radius: 24px;
+  color: var(--ink);
+  background: linear-gradient(150deg, #fff 50%, #eff9ff);
+  box-shadow: 0 28px 100px #00173180;
+  overscroll-behavior: contain;
+}
+.gift::backdrop {
+  background: #001a33bd;
+  backdrop-filter: blur(6px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gift[open] {
+    animation: gift-in 0.22s ease-out;
+  }
+  @keyframes gift-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+.gift-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background:
+    radial-gradient(ellipse at 100% 0, #118cc8, transparent 67%),
+    linear-gradient(120deg, #062541, #074574);
+  padding: 18px clamp(18px, 5vw, 30px);
+  color: white;
+}
+.gift-brand img {
+  border-radius: 50%;
+  background: white;
+}
+.gift-brand strong {
+  font-size: 16px;
+  line-height: 1.18;
+  max-width: 15ch;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+.gift-brand button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 50%;
+  margin-left: auto;
+  background: #ffffff18;
+}
+.gift-brand button:hover {
+  background: #ffffff33;
+}
+.gift-brand button:focus-visible {
+  outline-color: var(--mint);
+}
+.gift form {
+  padding: clamp(18px, 6vw, 32px);
+  padding-bottom: 14px;
+}
+.inner .gift h2 {
+  font-size: clamp(29px, 8.5vw, 40px);
+}
+.gift #gift-note {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 12px 0 22px;
+}
+.gift-presets {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.gift-presets button {
+  color: #054a77;
+  background: #eaf6ff;
+  border: 1px solid #bddcee;
+  border-radius: 13px;
+  font-size: clamp(15px, 4vw, 18px);
+  font-weight: 800;
+  padding: 12px 0;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+.gift-presets button:hover {
+  border-color: #056399;
+}
+.gift-presets button[aria-pressed='true'] {
+  color: white;
+  background: #075789;
+  border-color: #075789;
+  box-shadow: 0 5px 12px #073b6024;
+}
+.gift label,
+.gift-cancel {
+  font-size: 14px;
+  font-weight: 800;
+}
+.gift-field {
+  position: relative;
+  margin-top: 6px;
+}
+.gift-field span {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 18px;
+  color: #226589;
+  font-size: 22px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.gift-field input {
+  width: 100%;
+  padding: 12px 16px 12px 41px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+.gift-field input[aria-invalid='true'] {
+  border-color: #ae2733;
+}
+.gift #gift-error {
+  color: #aa1827;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-top: 10px;
+}
+.gift .action {
+  width: 100%;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+.gift-cancel {
+  display: block;
+  color: var(--link);
+  padding: 12px 20px;
+  margin: 5px auto 0;
+}
+.gift-cancel:hover {
+  text-decoration: underline;
+}
